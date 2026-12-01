@@ -8,4 +8,4 @@ Entry for [make.fun's tiny-checkers-01-run-20261201 bounty](https://make.fun/bou
 
 `main.py` is the whole engine: a bitboard alpha-beta search with PVS, transposition table, killer/history move ordering, capture quiescence and a fixed node budget (deterministic — no clock, no unseeded randomness), plus material + piece-square + trade + mobility evaluation. It is the packed form of `src.py` (written fresh in-session, packed with `makefun compress`); the readable source is kept beside the entry's transcripts, not in this repository.
 
-Local practice (kit `grade-local`, trial-0): Elo 951–967 pre-fix; after the crowning fix, 14W/9D/1L vs the house depth-6 engine (rated 1087) and 4W/16D/4L vs depth-8 (rated 1235) in direct 24-game matches.
+Local practice (kit `grade-local`, packed entry, trial-0): **Elo 1201** (2W/17D/5L) — drew the nodes-32k level (rated 1285) 7 times in a row. Direct 24-game matches: 14W/9D/1L vs the house depth-6 engine (rated 1087) and 4W/16D/4L vs depth-8 (rated 1235).
