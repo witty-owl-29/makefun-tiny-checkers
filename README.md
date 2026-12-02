@@ -10,4 +10,6 @@ Entry for [make.fun's tiny-checkers-01-run-20261201 bounty](https://make.fun/bou
 
 v5 (1 Dec): same play as v4, ~8% faster search (leaf fast path with jump/quiet checks, cheaper move ordering, `bit_count`) for clock headroom on the grader's 1 CPU — verified identical moves and node counts on 95 positions and an identical 4W/18D/2L direct match vs depth-8. Tested and rejected: LMR, king 200, mobility 5, flat node budget (blew the 360 s clock — 12 games lost on time), later halving thresholds — each lost Elo or blew the clock.
 
-Local practice (kit `grade-local`, packed entry, trial-0): **Elo 1201** (2W/17D/5L) — drew the nodes-32k level (rated 1285) 7 times in a row. Direct 24-game matches: 14W/9D/1L vs the house depth-6 engine (rated 1087) and 4W/16D/4L vs depth-8 (rated 1235).
+v6 (2 Dec): king-capture ordering bonus (+16 per captured king) and a TT key bucket for quiet>=28. Fixed-seed local gauntlet vs depth-8 + nodes-32k over 144 games (3 house seeds): 44.1% (19W/89D/36L) vs v5's 37.5% (13W/82D/49L). grade-local trial-0: Elo 1239 (3W/10D/11L); trial-1: Elo 1170 (3W/15D/6L).
+
+Local practice for v5 (kit `grade-local`, packed entry, trial-0): **Elo 1201** (2W/17D/5L) — drew the nodes-32k level (rated 1285) 7 times in a row. Direct 24-game matches: 14W/9D/1L vs the house depth-6 engine (rated 1087) and 4W/16D/4L vs depth-8 (rated 1235).
